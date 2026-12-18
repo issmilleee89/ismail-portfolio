@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ismail Syahputra — Fullstack Software Engineer &amp; AI Product Builder</title>
+<meta name="description" content="Ismail Syahputra is a Berlin-based fullstack software engineer building AI products, web platforms and data-driven applications with Next.js, Astro, FastAPI, PostgreSQL and local LLMs.">
+<meta property="og:title" content="Ismail Syahputra — Fullstack Software Engineer">
+<meta property="og:description" content="AI products, web platforms and data-driven applications, built end to end from Berlin.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://issmilleee.my.id/">
+<link rel="canonical" href="https://issmilleee.my.id/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10233b; --ink-2:#33475f; --muted:#63738a; --line:#dbe4ee;
+  --bg:#f7f9fc; --card:#ffffff; --accent:#0e7c7b; --accent-dark:#0a5f5e;
+  --accent-soft:#e3f2f1; --gold:#c99a3c; --radius:18px;
+  --shadow:0 18px 45px rgba(16,35,59,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--accent-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+h1,h2{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.section-lead{color:var(--muted);max-width:680px;margin-bottom:40px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,249,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{color:var(--ink-2);font-weight:600;font-size:.94rem}
+.nav-links a:hover{color:var(--accent-dark);text-decoration:none}
+.nav-cta{background:var(--ink);color:#fff!important;padding:9px 18px;border-radius:999px}
+.nav-cta:hover{background:var(--accent-dark)}
+.nav-toggle{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink)}
+
+/* Hero */
+.hero{padding:76px 0 64px;background:linear-gradient(180deg,#eef4f8 0%,var(--bg) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.1rem);margin-bottom:16px}
+.hero-role{font-size:clamp(1.1rem,2.4vw,1.35rem);font-weight:700;color:var(--accent-dark);margin-bottom:18px}
+.hero-text{color:var(--ink-2);font-size:1.06rem;max-width:600px;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:.96rem;transition:transform .15s ease,background .15s ease}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap}
+.stat b{display:block;font-size:1.45rem;line-height:1.2}
+.stat span{color:var(--muted);font-size:.86rem;font-weight:600}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:var(--shadow);display:block}
+.hero-badge{position:absolute;left:-18px;bottom:24px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:.88rem;font-weight:700}
+.hero-badge span{display:block;color:var(--muted);font-weight:600;font-size:.8rem}
+
+/* About / skills */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about-grid p{color:var(--ink-2);margin-bottom:16px}
+.skill-group{margin-bottom:22px}
+.skill-group h3{font-size:.92rem;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--accent-soft);color:var(--accent-dark);font-size:.83rem;font-weight:700;padding:6px 13px;border-radius:999px}
+.tag.neutral{background:#e9eef5;color:var(--ink-2)}
+
+/* Experience */
+.experience{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{border-left:2px solid var(--line);margin-left:8px}
+.t-item{position:relative;padding:0 0 38px 36px}
+.t-item:last-child{padding-bottom:4px}
+.t-item::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.t-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.t-head h3{font-size:1.14rem}
+.t-date{color:var(--accent-dark);font-weight:800;font-size:.86rem;white-space:nowrap}
+.t-org{color:var(--muted);font-weight:600;margin-bottom:10px}
+.t-item ul{padding-left:18px;color:var(--ink-2)}
+.t-item li{margin-bottom:6px}
+
+/* Projects */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filter-btn{border:1.5px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-weight:700;font-size:.9rem;padding:9px 20px;border-radius:999px;cursor:pointer}
+.filter-btn.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.project:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.project-cover{height:180px;overflow:hidden;background:linear-gradient(135deg,var(--ink),var(--accent))}
+.project-cover img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.project-cover.gradient{display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Fraunces',serif;font-size:1.7rem;font-weight:700;text-align:center;padding:20px}
+.project-cover.g2{background:linear-gradient(135deg,#3b2d5c,#7c4d9e)}
+.project-cover.g3{background:linear-gradient(135deg,#0a4d5e,#0e7c7b)}
+.project-cover.g4{background:linear-gradient(135deg,#6b3a12,#c99a3c)}
+.project-body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.project h3{font-size:1.16rem;line-height:1.3}
+.badge{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.badge.live{background:var(--accent-soft);color:var(--accent-dark)}
+.badge.private{background:#e9eef5;color:var(--ink-2)}
+.badge.dev{background:#f7ecd4;color:#8a6420}
+.project p{color:var(--ink-2);font-size:.95rem;flex:1}
+.project-links{display:flex;gap:18px;font-weight:700;font-size:.92rem}
+
+/* Research / education */
+.research{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.pub{padding:20px 0;border-bottom:1px solid var(--line)}
+.pub:first-of-type{padding-top:4px}
+.pub h3{font-size:1.02rem;line-height:1.45;margin-bottom:4px}
+.pub p{color:var(--muted);font-size:.92rem}
+.edu-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:18px}
+.edu-card h3{font-size:1.05rem;margin-bottom:4px}
+.edu-card p{color:var(--muted);font-size:.93rem}
+.cert-list{list-style:none;color:var(--ink-2);font-size:.95rem}
+.cert-list li{padding:9px 0;border-bottom:1px solid var(--line)}
+.cert-list li:last-child{border-bottom:0}
+
+/* Contact */
+.contact{text-align:center}
+.contact .section-lead{margin-left:auto;margin-right:auto}
+.contact-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.languages{color:var(--muted);font-weight:600;font-size:.94rem}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:860px){
+  section{padding:60px 0}
+  .hero-grid,.about-grid,.two-col{grid-template-columns:1fr}
+  .hero-photo{max-width:380px}
+  .nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:10px 24px 18px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links li{padding:9px 0}
+  .nav-toggle{display:block}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#top">Ismail Syahputra<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a class="nav-cta" href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Berlin, Germany</p>
+      <h1>Ismail Syahputra</h1>
+      <p class="hero-role">Fullstack Software Engineer &amp; AI Product Builder</p>
+      <p class="hero-text">I design and build complete products end to end — AI products with voice
+        interaction and retrieval-augmented generation, multilingual client websites with headless CMS,
+        learning platforms, and privacy-first local-LLM tools. My background in information systems, data analytics and teaching shapes how I
+        work: structured, measurable, and focused on the people using the product.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View my work</a>
+        <a class="btn btn-ghost" href="Ismail_Syahputra_Resume_IT.pdf" download>Download CV (PDF)</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>10+</b><span>Products &amp; client sites shipped</span></div>
+        <div class="stat"><b>4</b><span>Languages on one client site</span></div>
+        <div class="stat"><b>3</b><span>Peer-reviewed publications</span></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="Foto_Profil.png" alt="Portrait of Ismail Syahputra"
+           onerror="this.onerror=null;this.src='https://issmilleee89.github.io/ismail-portfolio/Foto_Profil.png'">
+      <div class="hero-badge">Lead Software Engineer<span>AI product &middot; web &middot; Android</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <p class="eyebrow">About</p>
+    <h2>From data and teaching to building AI products</h2>
+    <div class="about-grid">
+      <div>
+        <p>With a bachelor's degree in Information Systems and experience in IT support, informatics
+          teaching and business data analysis, I moved into fullstack software engineering and now lead
+          development of AI products — web, Android, voice interaction and the infrastructure behind
+          them.</p>
+        <p>As a freelancer I build websites and platforms for clients in Berlin and Indonesia, from
+          multilingual marketing sites with visual CMS editing to a full learning-management system for
+          a tutoring centre. I care about privacy-conscious architecture, honest product behaviour, and
+          shipping in small, verifiable steps.</p>
+      </div>
+      <div>
+        <div class="skill-group">
+          <h3>Frontend &amp; Mobile</h3>
+          <div class="tags">
+            <span class="tag">TypeScript</span><span class="tag">Next.js / React</span>
+            <span class="tag">Astro</span><span class="tag">Tailwind CSS</span>
+            <span class="tag">Kotlin / Jetpack Compose</span><span class="tag">Flutter</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Backend, Data &amp; AI</h3>
+          <div class="tags">
+            <span class="tag">Python / FastAPI</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Prisma</span><span class="tag">SQL</span>
+            <span class="tag">LLM APIs &amp; RAG</span><span class="tag">Ollama (local LLM)</span>
+            <span class="tag">Whisper</span><span class="tag">PM4Py</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Platform &amp; Delivery</h3>
+          <div class="tags">
+            <span class="tag neutral">Docker</span><span class="tag neutral">Dokploy</span>
+            <span class="tag neutral">CI/CD (GitHub Actions)</span><span class="tag neutral">Payload CMS</span>
+            <span class="tag neutral">TinaCMS</span><span class="tag neutral">Power BI</span>
+            <span class="tag neutral">IT Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="container">
+    <p class="eyebrow">Career</p>
+    <h2>Professional experience</h2>
+    <p class="section-lead">A path from education and data into leading AI product development.</p>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-head"><h3>Lead Software Engineer</h3><span class="t-date">Jul 2026 – Present</span></div>
+        <ul>
+          <li>Built the web app (Next.js, Tailwind CSS) with chat, dashboards and onboarding, plus a native Android app (Kotlin / Jetpack Compose) with offline-first sync.</li>
+          <li>Designed the PostgreSQL schema for users, conversations and progress tracking; integrated LLM APIs with retrieval-augmented generation.</li>
+          <li>Implemented secure authentication (JWT, OAuth2) and role-based access.</li>
+          <li>Set up CI/CD and automated deployment with Docker and Dokploy on self-hosted infrastructure, with monitoring and analytics.</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-head"><h3>Fullstack Software Engineer</h3><span class="t-date">Feb 2026 – Present</span></div>
+        <p class="t-org">Freelance — Berlin &amp; remote</p>
+        <ul>
+          <li>Website relaunch and headless CMS for a Berlin personnel-services company: Astro frontend, Payload CMS with visual block editing, self-hosted deployment.</li>
+          <li>Built the four-language website for Kohana Studio, an aesthetic permanent make-up studio in Berlin.</li>
+          <li>Redesigned the bilingual Hua De Tang website (Next.js, TinaCMS).</li>
+          <li>Built and maintain a learning-management platform for a tutoring centre — question bank, tryout simulation, teacher and admin workflows.</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-head"><h3>Business Data Analyst Intern</h3><span class="t-date">Nov 2025 – Feb 2026</span></div>
+        <p class="t-org">AI Vision Strategies — Berlin, Germany</p>
+        <ul>
+          <li>Collected, cleaned and visualised data for multi-domain research projects.</li>
+          <li>Built dashboards and reports with Python, SQL and PM4Py to support data-driven decisions.</li>
+          <li>Delivered automation recommendations with cross-functional teams.</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-head"><h3>IT Support &amp; Informatics Teacher</h3><span class="t-date">2022 – 2024</span></div>
+        <p class="t-org">Full-time — Indonesia</p>
+        <ul>
+          <li>Maintained school computer networks and peripheral devices; supported staff and classroom systems.</li>
+          <li>Taught Information Technology and Computer Science; coached robotics and Informatics Olympiad teams.</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-head"><h3>Learning Mentor / Private Tutor</h3><span class="t-date">2015 – Present</span></div>
+        <p class="t-org">Private tutoring programme</p>
+        <ul>
+          <li>Founded and manage a tutoring programme for physics and mathematics, with interactive learning modules.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <p class="eyebrow">Selected work</p>
+    <h2>Projects</h2>
+    <p class="section-lead">Client work, AI products and open self-projects. Private repositories are marked —
+      happy to walk through the code and architecture in a call.</p>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="client">Client work</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="product">Products</button>
+      <button class="filter-btn" data-filter="education">Education</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+
+      <article class="project" data-cat="client">
+        <div class="project-cover gradient g3">Persos</div>
+        <div class="project-body">
+          <div class="project-top"><h3>Persos — Website Relaunch &amp; CMS</h3><span class="badge private">Private</span></div>
+          <p>Complete website relaunch for a Berlin healthcare staffing company: Astro frontend, Payload
+            CMS with visual block editing for the marketing team, SEO landing pages, form-to-CRM
+            integration and automated Google-reviews import, deployed via Dokploy.</p>
+          <div class="tags"><span class="tag neutral">Astro</span><span class="tag neutral">Payload CMS</span><span class="tag neutral">TypeScript</span><span class="tag neutral">Dokploy</span></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="education product">
+        <div class="project-cover gradient g2">Ambisi LMS</div>
+        <div class="project-body">
+          <div class="project-top"><h3>Wijaya Edu / Ambisi — Learning Platform</h3><span class="badge live">Live</span></div>
+          <p>Learning-management system for a tutoring centre preparing students for national exams:
+            question bank, timed tryout simulation with auto-grading, structured materials, teacher
+            correction workflows and an admin analytics dashboard.</p>
+          <div class="tags"><span class="tag neutral">Next.js</span><span class="tag neutral">PostgreSQL</span><span class="tag neutral">Prisma</span><span class="tag neutral">Tailwind CSS</span></div>
+          <div class="project-links"><a href="https://wijaya-edu.vercel.app" target="_blank" rel="noopener">Live site &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="client">
+        <div class="project-cover gradient g4">Kohana Studio</div>
+        <div class="project-body">
+          <div class="project-top"><h3>Kohana Studio Berlin</h3><span class="badge live">Live</span></div>
+          <p>Four-language website (German, English, Russian, Ukrainian) for an aesthetic permanent
+            make-up studio in Berlin — fast static Astro build with a calm, premium design and
+            video storytelling.</p>
+          <div class="tags"><span class="tag neutral">Astro</span><span class="tag neutral">Tailwind CSS</span><span class="tag neutral">i18n &times;4</span></div>
+          <div class="project-links"><a href="https://www.kohana-studio.de" target="_blank" rel="noopener">Live site &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="client">
+        <div class="project-cover"><img src="images/projects/huadetang/Screenshot 2026-04-09 092243.png" alt="Hua De Tang website"
+          onerror="this.onerror=null;this.src='https://issmilleee89.github.io/ismail-portfolio/images/projects/huadetang/Screenshot%202026-04-09%20092243.png'"></div>
+        <div class="project-body">
+          <div class="project-top"><h3>Hua De Tang</h3><span class="badge live">Live</span></div>
+          <p>Bilingual (German / English) website redesign with headless TinaCMS editing, improving
+            accessibility, engagement and day-to-day content updates for the client.</p>
+          <div class="tags"><span class="tag neutral">Next.js</span><span class="tag neutral">TinaCMS</span><span class="tag neutral">Tailwind CSS</span></div>
+          <div class="project-links"><a href="https://www.hua-de-tang.com" target="_blank" rel="noopener">Live site &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ai">
+        <div class="project-cover gradient g3">KidnAI</div>
+        <div class="project-body">
+          <div class="project-top"><h3>KidnAI — Local LLM for Nephrology</h3><span class="badge dev">In development</span></div>
+          <p>On-premise AI assistant for nephrology physicians: clinical conversation support, medical
+            document search (RAG) and audio transcription, with the LLM running entirely locally via
+            Ollama — designed for German healthcare compliance (GDPR, EU AI Act).</p>
+          <div class="tags"><span class="tag neutral">FastAPI</span><span class="tag neutral">React</span><span class="tag neutral">Ollama</span><span class="tag neutral">ChromaDB</span><span class="tag neutral">Whisper</span></div>
+          <div class="project-links"><a href="https://github.com/issmileee/KidnAI" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ai">
+        <div class="project-cover gradient g2">MindCare</div>
+        <div class="project-body">
+          <div class="project-top"><h3>MindCare — Local RAG for Mental-Health Clinics</h3><span class="badge dev">Prototype</span></div>
+          <p>Prototype local AI system for mental-health clinics. Retrieval-augmented answers over clinic
+            documents with streaming chat and audio transcription — 100% local processing, no patient
+            data leaves the machine.</p>
+          <div class="tags"><span class="tag neutral">FastAPI</span><span class="tag neutral">React</span><span class="tag neutral">RAG</span><span class="tag neutral">Ollama</span></div>
+          <div class="project-links"><a href="https://github.com/issmileee/mindcare" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="education product">
+        <div class="project-cover"><img src="images/projects/bk-connect/Screenshot 2026-04-09 075847.png" alt="BK-Connect dashboard"
+          onerror="this.onerror=null;this.src='https://issmilleee89.github.io/ismail-portfolio/images/projects/bk-connect/Screenshot%202026-04-09%20075847.png'"></div>
+        <div class="project-body">
+          <div class="project-top"><h3>BK-Connect — School Counselling Booking</h3><span class="badge live">Open source</span></div>
+          <p>Digital booking platform for school guidance counsellors: students book slots in real time,
+            counsellors manage a smart queue, sensitive-word detection flags urgent cases, and session
+            records stay organised.</p>
+          <div class="tags"><span class="tag neutral">Next.js</span><span class="tag neutral">PostgreSQL</span><span class="tag neutral">Prisma</span><span class="tag neutral">NextAuth</span></div>
+          <div class="project-links"><a href="https://github.com/issmileee/bk-connect" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="product">
+        <div class="project-cover"><img src="images/projects/invoi/dashboard.png" alt="Invoi dashboard"
+          onerror="this.onerror=null;this.src='https://issmilleee89.github.io/ismail-portfolio/images/projects/invoi/dashboard.png'"></div>
+        <div class="project-body">
+          <div class="project-top"><h3>Invoi — Self-Hosted Invoicing</h3><span class="badge live">Open source</span></div>
+          <p>Privacy-first invoice management for freelancers and small businesses: split-view invoice
+            builder with live preview, tax and discount handling, payment-status tracking, financial
+            dashboard and PDF/CSV export. Runs in Docker.</p>
+          <div class="tags"><span class="tag neutral">Next.js</span><span class="tag neutral">SQLite</span><span class="tag neutral">Prisma</span><span class="tag neutral">Docker</span></div>
+          <div class="project-links"><a href="https://github.com/issmileee/invoi" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ai product">
+        <div class="project-cover"><img src="images/projects/goalify/Screenshot 2026-04-10 095842.png" alt="Goalify app"
+          onerror="this.onerror=null;this.src='https://issmilleee89.github.io/ismail-portfolio/images/projects/goalify/Screenshot%202026-04-10%20095842.png'"></div>
+        <div class="project-body">
+          <div class="project-top"><h3>Goalify — AI Personal-Development Coach</h3><span class="badge dev">In development</span></div>
+          <p>Android app that turns personal goals into personalised plans, daily checklists and adaptive
+            progress tracking, with an AI coach adjusting the path as life happens.</p>
+          <div class="tags"><span class="tag neutral">Android</span><span class="tag neutral">AI coaching</span><span class="tag neutral">Mobile UX</span></div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="product">
+        <div class="project-cover gradient g4">Electricity Tracker</div>
+        <div class="project-body">
+          <div class="project-top"><h3>Daily Electricity Tracker</h3><span class="badge live">Open source</span></div>
+          <p>Flutter app for monitoring household electricity consumption: meter readings per device,
+            usage history, energy statistics and efficiency recommendations in a calm Material 3 design.</p>
+          <div class="tags"><span class="tag neutral">Flutter</span><span class="tag neutral">Dart</span><span class="tag neutral">Material 3</span></div>
+          <div class="project-links"><a href="https://github.com/issmileee/daily_electricity_tracker" target="_blank" rel="noopener">GitHub &#8599;</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="research" id="research">
+  <div class="container">
+    <p class="eyebrow">Background</p>
+    <h2>Research, education &amp; certifications</h2>
+    <div class="two-col">
+      <div>
+        <div class="pub">
+          <h3>Sentiment Analysis of Twitter Users on the Topic of Nusantara Vaccines</h3>
+          <p>Syahputra, I., &amp; Samihardjo, R. (2022) — Journal of Information Studies &amp; Technology</p>
+          <a href="https://doi.org/10.5339/jist.2022.4" target="_blank" rel="noopener">View publication &#8599;</a>
+        </div>
+        <div class="pub">
+          <h3>Performance Analysis of Heuristic Miner and Genetics Algorithm in Process Cube</h3>
+          <p>Andreswari, R., Syahputra, I., &amp; Lubis, M. (2021) — International Journal on Advanced Science, Engineering and Information Technology</p>
+          <a href="https://doi.org/10.18517/ijaseit.11.1.11544" target="_blank" rel="noopener">View publication &#8599;</a>
+        </div>
+        <div class="pub">
+          <h3>Classroom Action Research Using Student Team Achievement Division Approach</h3>
+          <p>Andreswari, R., &amp; Syahputra, I. (2019) — Journal of Physics: Conference Series</p>
+          <a href="https://doi.org/10.1088/1742-6596/1193/1/012003" target="_blank" rel="noopener">View publication &#8599;</a>
+        </div>
+      </div>
+      <div>
+        <div class="edu-card">
+          <h3>Bachelor of Information Systems</h3>
+          <p>Widyatama University, Bandung — 2017–2021</p>
+        </div>
+        <ul class="cert-list">
+          <li>Cisco Networking Academy — Student Level Credential (2019)</li>
+          <li>SAP01 — SAP Overview (2021)</li>
+          <li>SAP AC010 — Business Process in Financial Accounting (2021)</li>
+          <li>Warstek Bootcamp Coding 2.0 — Data, SQL &amp; Python, Progate (2021)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h2>Let&rsquo;s build something useful</h2>
+    <p class="section-lead">Open to fullstack and AI product roles, freelance web platforms, and
+      collaborations in Berlin or remote.</p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:ismail.naits@gmail.com">ismail.naits@gmail.com</a>
+      <a class="btn btn-ghost" href="https://github.com/issmileee" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ismail-syahputra-2236bb227/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="languages">Berlin, Germany &middot; Indonesian (native) &middot; English (intermediate) &middot; German (A1, learning)</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <span>&copy; <span id="year">2026</span> Ismail Syahputra</span>
+    <span>Built as a fast static site — no trackers.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+var toggle = document.getElementById('navToggle');
+var links = document.getElementById('navLinks');
+toggle.addEventListener('click', function () { links.classList.toggle('open'); });
+links.addEventListener('click', function () { links.classList.remove('open'); });
+
+var buttons = document.querySelectorAll('.filter-btn');
+var cards = document.querySelectorAll('#projectsGrid .project');
+buttons.forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    buttons.forEach(function (b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    cards.forEach(function (card) {
+      var show = f === 'all' || card.getAttribute('data-cat').split(' ').indexOf(f) !== -1;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>

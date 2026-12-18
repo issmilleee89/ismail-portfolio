@@ -1,0 +1,149 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3749 >>
+stream
+BT /F2 20 Tf 54 742.0 Td (Ismail Syahputra) Tj ET
+BT /F1 10 Tf 54 714.0 Td (Berlin, Germany | ismail.naits@gmail.com | +49 176 62107305) Tj ET
+BT /F2 12.5 Tf 54 690.0 Td (Professional Summary) Tj ET
+0.75 g 54 672.0 m 558 672.0 l S 0 g
+BT /F1 10 Tf 54 662.0 Td (AI Enthusiast and Software Engineer with a background in Information Systems and data) Tj ET
+BT /F1 10 Tf 54 648.5 Td (analytics, transitioning from education into IT and software engineering. Uses AI-assisted) Tj ET
+BT /F1 10 Tf 54 635.0 Td (development to design and build several fullstack self-projects end to end. Experienced in IT) Tj ET
+BT /F1 10 Tf 54 621.5 Td (support, teaching informatics, process mining \(PM4Py\), and conducting data-driven research) Tj ET
+BT /F1 10 Tf 54 608.0 Td (projects. Passionate about data analysis, machine learning, and process optimization with) Tj ET
+BT /F1 10 Tf 54 594.5 Td (skills in Python, SQL, and visualization tools.) Tj ET
+BT /F2 12.5 Tf 54 573.0 Td (Core Competencies) Tj ET
+0.75 g 54 555.0 m 558 555.0 l S 0 g
+BT /F1 10 Tf 54 545.0 Td (- Data Analysis & Visualization \(Python, SQL, Excel\)) Tj ET
+BT /F1 10 Tf 54 529.5 Td (- IT Support & Troubleshooting) Tj ET
+BT /F1 10 Tf 54 514.0 Td (- Data Cleaning & ETL) Tj ET
+BT /F1 10 Tf 54 498.5 Td (- Problem Solving & Analytical Thinking) Tj ET
+BT /F1 10 Tf 54 483.0 Td (- Technical Documentation & Reporting) Tj ET
+BT /F1 10 Tf 54 467.5 Td (- Teaching & Mentoring) Tj ET
+BT /F2 12.5 Tf 54 446.0 Td (Professional Experience) Tj ET
+0.75 g 54 428.0 m 558 428.0 l S 0 g
+BT /F2 10.5 Tf 54 418.0 Td (Fullstack Software Engineer - Freelance, February 2026 - Present) Tj ET
+BT /F1 10 Tf 54 400.0 Td (- Web Development: redesigned the website www.hua-de-tang.com \(March 2026\); built a website) Tj ET
+BT /F1 10 Tf 66 386.5 Td (  for Kohana Aesthetic Permanent Make-Up \(www.kohana-studio.de\).) Tj ET
+BT /F1 10 Tf 54 371.0 Td (- Built and maintain the LMS platform wijaya-edu.vercel.app for a tutoring center \(June 2026) Tj ET
+BT /F1 10 Tf 66 357.5 Td (  - Present\).) Tj ET
+BT /F2 10.5 Tf 54 342.0 Td (Lead Software Engineer \(July 2026 - Present\)) Tj ET
+BT /F1 10 Tf 54 324.0 Td (- Designed and implemented PostgreSQL database schema with relational models for users,) Tj ET
+BT /F1 10 Tf 66 310.5 Td (  conversations, assessments, and progress tracking.) Tj ET
+BT /F1 10 Tf 54 295.0 Td (- Built responsive UI/UX with Next.js \(React\) and Tailwind CSS, implementing interactive) Tj ET
+BT /F1 10 Tf 66 281.5 Td (  dashboards, chat interfaces, and onboarding flows.) Tj ET
+BT /F1 10 Tf 54 266.0 Td (- Developed native Android application using Kotlin/Jetpack Compose with offline-first) Tj ET
+BT /F1 10 Tf 66 252.5 Td (  architecture and local data synchronization.) Tj ET
+BT /F1 10 Tf 54 237.0 Td (- Configured CI/CD pipelines and automated deployment via Docker and Dokploy on self-hosted) Tj ET
+BT /F1 10 Tf 66 223.5 Td (  infrastructure.) Tj ET
+BT /F1 10 Tf 54 208.0 Td (- Integrated LLM APIs \(OpenAI, local Ollama\) with a RAG pipeline for personalized) Tj ET
+BT /F1 10 Tf 66 194.5 Td (  conversation memory.) Tj ET
+BT /F1 10 Tf 54 179.0 Td (- Implemented secure authentication \(JWT, OAuth2\), role-based access control, and end-to-end) Tj ET
+BT /F1 10 Tf 66 165.5 Td (  encryption for sensitive user data.) Tj ET
+BT /F1 10 Tf 54 150.0 Td (- Set up monitoring, logging, and analytics \(PostHog, Prometheus\) for production) Tj ET
+BT /F1 10 Tf 66 136.5 Td (  observability and user behavior insights.) Tj ET
+BT /F2 10.5 Tf 54 121.0 Td (Business Data Analyst Intern - AI Vision Strategies, Berlin, Germany \(November 2025 -) Tj ET
+BT /F2 10.5 Tf 54 105.0 Td (February 2026\)) Tj ET
+BT /F1 10 Tf 54 87.0 Td (- Collected, cleaned and visualized data for multi-domain research projects.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3733 >>
+stream
+BT /F1 10 Tf 54 742.0 Td (- Built dashboards and reports with Python, SQL and PM4Py to support data-driven decision-) Tj ET
+BT /F1 10 Tf 66 728.5 Td (  making.) Tj ET
+BT /F1 10 Tf 54 713.0 Td (- Delivered actionable insights and automation recommendations with cross-functional teams.) Tj ET
+BT /F2 10.5 Tf 54 697.5 Td (IT Support & Informatics Teacher - Full-time, 2022 - 2024) Tj ET
+BT /F1 10 Tf 54 679.5 Td (- Maintained school computer networks and peripheral devices; supported staff and classroom) Tj ET
+BT /F1 10 Tf 66 666.0 Td (  systems.) Tj ET
+BT /F1 10 Tf 54 650.5 Td (- Taught Information Technology and Computer Science; coached robotics and Informatics) Tj ET
+BT /F1 10 Tf 66 637.0 Td (  Olympiad teams.) Tj ET
+BT /F2 10.5 Tf 54 621.5 Td (Learning Mentor / Private Tutor - 2015 - Present) Tj ET
+BT /F1 10 Tf 54 603.5 Td (- Founded and manage a private tutoring program for physics and mathematics.) Tj ET
+BT /F2 12.5 Tf 54 582.0 Td (Portfolio Projects) Tj ET
+0.75 g 54 564.0 m 558 564.0 l S 0 g
+BT /F1 10 Tf 54 554.0 Td (GitHub: github.com/issmileee) Tj ET
+BT /F1 10 Tf 54 538.5 Td (- BK-Connect - Digital Counseling Booking Platform for Schools. Fullstack self-project.) Tj ET
+BT /F1 10 Tf 66 525.0 Td (  github.com/issmileee/bk-connect) Tj ET
+BT /F1 10 Tf 54 509.5 Td (- Invoi - a self-hosted invoice management app designed for freelancers, small and medium-) Tj ET
+BT /F1 10 Tf 66 496.0 Td (  sized businesses, and contractors. Fullstack self-project. github.com/issmileee/invoi) Tj ET
+BT /F1 10 Tf 54 480.5 Td (- KidnAI - a local LLM-based AI assistant for nephrology physicians, assisting with clinical) Tj ET
+BT /F1 10 Tf 66 467.0 Td (  conversations, medical document search \(RAG\), and audio transcription, with an LLM that) Tj ET
+BT /F1 10 Tf 66 453.5 Td (  runs entirely on-premise \(Ollama\). Fullstack self-project \(in development\).) Tj ET
+BT /F1 10 Tf 66 440.0 Td (  github.com/issmileee/KidnAI) Tj ET
+BT /F1 10 Tf 54 424.5 Td (- MindCare - a prototype of a local AI system based on RAG \(Retrieval-Augmented Generation\)) Tj ET
+BT /F1 10 Tf 66 411.0 Td (  for mental health clinics. All data is processed 100% locally. Fullstack self-project \(in) Tj ET
+BT /F1 10 Tf 66 397.5 Td (  development\). github.com/issmileee/mindcare) Tj ET
+BT /F1 10 Tf 54 382.0 Td (- Daily Electricity Tracker - an Android app for monitoring, tracking, and analyzing) Tj ET
+BT /F1 10 Tf 66 368.5 Td (  household electricity consumption. Personal project.) Tj ET
+BT /F1 10 Tf 66 355.0 Td (  github.com/issmileee/daily_electricity_tracker) Tj ET
+BT /F1 10 Tf 54 339.5 Td (- Goalify - AI-powered personal development coach for Android. Personal project.) Tj ET
+BT /F2 12.5 Tf 54 318.0 Td (Education) Tj ET
+0.75 g 54 300.0 m 558 300.0 l S 0 g
+BT /F1 10 Tf 54 290.0 Td (Bachelor of Information Systems - Widyatama University, Bandung \(2017 - 2021\)) Tj ET
+BT /F2 12.5 Tf 54 268.5 Td (Certifications & Training) Tj ET
+0.75 g 54 250.5 m 558 250.5 l S 0 g
+BT /F1 10 Tf 54 240.5 Td (- Cisco Networking Academy - Student Level Credential \(2019\)) Tj ET
+BT /F1 10 Tf 54 225.0 Td (- SAP01 - SAP Overview \(2021\)) Tj ET
+BT /F1 10 Tf 54 209.5 Td (- SAP AC010 - Business Process in Financial Accounting \(2021\)) Tj ET
+BT /F1 10 Tf 54 194.0 Td (- Warstek Bootcamp Coding 2.0 - Data \(SQL & Python\), Progate \(2021\)) Tj ET
+BT /F2 12.5 Tf 54 172.5 Td (Technical Skills) Tj ET
+0.75 g 54 154.5 m 558 154.5 l S 0 g
+BT /F1 10 Tf 54 144.5 Td (Languages: Python, SQL, HTML, CSS, Java) Tj ET
+BT /F1 10 Tf 54 129.0 Td (Tools: PM4Py, MS Workspace, MS Excel, PowerPoint, Google Workspace, VS Code, PowerBI) Tj ET
+BT /F2 12.5 Tf 54 107.5 Td (Languages) Tj ET
+0.75 g 54 89.5 m 558 89.5 l S 0 g
+BT /F1 10 Tf 54 79.5 Td (- Indonesian - Native) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 483 >>
+stream
+BT /F1 10 Tf 54 742.0 Td (- German - A1) Tj ET
+BT /F1 10 Tf 54 726.5 Td (- English - Intermediate) Tj ET
+BT /F2 12.5 Tf 54 705.0 Td (Additional Information) Tj ET
+0.75 g 54 687.0 m 558 687.0 l S 0 g
+BT /F1 10 Tf 54 677.0 Td (- Open to relocation and career transition in AI, IT Support, Data Analytics, or Machine) Tj ET
+BT /F1 10 Tf 66 663.5 Td (  Learning fields.) Tj ET
+BT /F1 10 Tf 54 648.0 Td (- Enthusiastic learner with continuous self-development in AI, tech and data.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000004263 00000 n 
+0000004399 00000 n 
+0000008184 00000 n 
+0000008321 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+8856
+%%EOF
